@@ -1,0 +1,52 @@
+﻿@model IEnumerable<GameStore.Models.SanPham>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Areas/Admin/Views/Shared/layoutAdmin.cshtml";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.tenSP)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.giaTien)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.chitietSP)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.DanhMuc.tenDM)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.tenSP)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.giaTien)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.chitietSP)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.DanhMuc.tenDM)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.maSP }) |
+            @Html.ActionLink("Details", "Details", new { id=item.maSP }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.maSP })
+        </td>
+    </tr>
+}
+
+</table>

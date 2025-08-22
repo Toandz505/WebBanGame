@@ -1,0 +1,655 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|c:\\users\\fpt\\documents\\backup2\\game store\\game store\\game-store-asp\\game-store-asp\\gamestore\\gamestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\giohang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\giohang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\giohang\\thanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\giohang\\thanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\controllers\\adminhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\controllers\\adminhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\controllers\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\controllers\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\games\\danhmuc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\games\\danhmuc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\games\\chitietsp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\games\\chitietsp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/MSI_TESTSQL/GameStore/True/SqlTable/dbo.DanhMuc.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\games\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\games\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/MSI_TESTSQL/GameStore/True/SqlTable/dbo.HinhAnh.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\models\\gamestore.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\models\\gamestore.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\home\\donhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\home\\donhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\games\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\games\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\sanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\sanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\sanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\sanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\sanpham\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\sanpham\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\sanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\sanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\sanphamold\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\sanphamold\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\nguoidung\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\nguoidung\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\shared\\layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\shared\\layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\nguoidung\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\nguoidung\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\content\\store.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\content\\store.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\donhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\donhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\nguoidung\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\nguoidung\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\areas\\admin\\views\\nguoidung\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\areas\\admin\\views\\nguoidung\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "GameStore\\Controllers\\GamesController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAswCwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:22.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminHomeController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Controllers\\AdminHomeController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Controllers\\AdminHomeController.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Controllers\\AdminHomeController.cs",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Controllers\\AdminHomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:22.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Controllers\\GioHangController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Controllers\\GioHangController.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Controllers\\GioHangController.cs",
+              "RelativeToolTip": "GameStore\\Controllers\\GioHangController.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAADAAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:21.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "GameStore\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAC4AAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:22.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Controllers\\UserController.cs",
+              "RelativeToolTip": "GameStore\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAswFwAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:22.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2023-11-15T11:43:22.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2023-11-15T11:43:22.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NguoiDungController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Controllers\\NguoiDungController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Controllers\\NguoiDungController.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Controllers\\NguoiDungController.cs",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Controllers\\NguoiDungController.cs",
+              "ViewState": "AQIAAFUAAAAAAAAAAAAswGQAAABeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:22.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\GioHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\GioHang\\Index.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\GioHang\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\GioHang\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T12:00:49.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ThanhToan.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\GioHang\\ThanhToan.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\GioHang\\ThanhToan.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\GioHang\\ThanhToan.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\GioHang\\ThanhToan.cshtml",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2023-11-15T11:43:22.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DonHangController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAAFMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:22.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "ViewState": "AQIAALQAAAAAAAAAAAAswHsAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:22.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DanhMuc.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Games\\DanhMuc.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Games\\DanhMuc.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Games\\DanhMuc.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Games\\DanhMuc.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChiTietSP.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Games\\ChiTietSP.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Games\\ChiTietSP.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Games\\ChiTietSP.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Games\\ChiTietSP.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAD4AAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "dbo.DanhMuc.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/MSI_TESTSQL/GameStore/True/SqlTable/dbo.DanhMuc.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/MSI_TESTSQL/GameStore/True/SqlTable/dbo.DanhMuc.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2023-11-16T13:34:39.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Games\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Games\\Index.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Games\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Games\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "dbo.HinhAnh.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/MSI_TESTSQL/GameStore/True/SqlTable/dbo.HinhAnh.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/MSI_TESTSQL/GameStore/True/SqlTable/dbo.HinhAnh.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2023-11-16T13:35:02.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "GameStore\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Models\\Cart.cs",
+              "RelativeToolTip": "GameStore\\Models\\Cart.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-16T13:30:54.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GameStore.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Models\\GameStore.edmx",
+              "RelativeDocumentMoniker": "GameStore\\Models\\GameStore.edmx",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Models\\GameStore.edmx [Diagram1]",
+              "RelativeToolTip": "GameStore\\Models\\GameStore.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2023-11-16T13:30:51.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DonHang.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Home\\DonHang.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Home\\DonHang.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Home\\DonHang.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Home\\DonHang.cshtml",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAwB8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-16T13:30:07.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Games\\Search.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Games\\Search.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Views\\Games\\Search.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Games\\Search.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABcAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Global.asax.cs",
+              "RelativeDocumentMoniker": "GameStore\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Global.asax.cs",
+              "RelativeToolTip": "GameStore\\Global.asax.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2023-11-15T11:48:15.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Web.config",
+              "RelativeDocumentMoniker": "GameStore\\Web.config",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Web.config",
+              "RelativeToolTip": "GameStore\\Web.config",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEQAAAAFAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2023-11-15T11:43:22.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminAreaRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-15T11:43:21.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAB4AAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:21.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Details.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\SanPham\\Details.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Details.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\SanPham\\Details.cshtml",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAAB8AAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:21.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Delete.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\SanPham\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Delete.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\SanPham\\Delete.cshtml",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwBsAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:21.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAAwB0AAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:21.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAwBUAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPhamOld\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\SanPhamOld\\Index.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\SanPhamOld\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\SanPhamOld\\Index.cshtml",
+              "ViewState": "AQIAABQAAAAAAAAAAAAAwCMAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "NguoiDung.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Models\\NguoiDung.cs",
+              "RelativeDocumentMoniker": "GameStore\\Models\\NguoiDung.cs",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Models\\NguoiDung.cs",
+              "RelativeToolTip": "GameStore\\Models\\NguoiDung.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAAACMAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2023-11-15T11:43:22.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\NguoiDung\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\NguoiDung\\Index.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\NguoiDung\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\NguoiDung\\Index.cshtml",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAADAAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "layoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\Shared\\layoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\Shared\\layoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\Shared\\layoutAdmin.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\Shared\\layoutAdmin.cshtml",
+              "ViewState": "AQIAAFgAAAAAAAAAAAAAAFgAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\NguoiDung\\Create.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\NguoiDung\\Create.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\NguoiDung\\Create.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\NguoiDung\\Create.cshtml",
+              "ViewState": "AQIAADUAAAAAAAAAAAAAAEQAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "web.config",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\web.config",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\web.config",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\web.config",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2023-11-15T11:43:22.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "store.css",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Content\\store.css",
+              "RelativeDocumentMoniker": "GameStore\\Content\\store.css",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Content\\store.css",
+              "RelativeToolTip": "GameStore\\Content\\store.css",
+              "ViewState": "AQIAAAEAAAAAAAAAAABBwAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2023-11-15T11:43:22.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\NguoiDung\\Details.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\NguoiDung\\Details.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\NguoiDung\\Details.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\NguoiDung\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\NguoiDung\\Delete.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Areas\\Admin\\Views\\NguoiDung\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\GameStore\\Areas\\Admin\\Views\\NguoiDung\\Delete.cshtml",
+              "RelativeToolTip": "GameStore\\Areas\\Admin\\Views\\NguoiDung\\Delete.cshtml",
+              "ViewState": "AQIAACwAAAAAAAAAAKBrwAsAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-15T11:43:22.698Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
