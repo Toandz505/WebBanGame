@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|c:\\users\\fpt\\documents\\backup2\\game store\\game store\\game-store-asp\\game-store-asp\\gamestore\\gamestore\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -11,7 +11,7 @@
       "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|c:\\users\\fpt\\documents\\backup2\\game store\\game store\\game-store-asp\\game-store-asp\\gamestore\\gamestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|C:\\Users\\FPT\\Documents\\Backup2\\game store\\game store\\game-store-asp\\game-store-asp\\GameStore\\gamestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{47585947-0CCD-40AC-9656-74D86A16F748}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
@@ -241,8 +241,7 @@
               "RelativeToolTip": "GameStore\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2023-11-15T11:43:22.691Z",
-              "EditorCaption": ""
+              "WhenOpened": "2023-11-15T11:43:22.691Z"
             },
             {
               "$type": "Document",
@@ -254,8 +253,7 @@
               "RelativeToolTip": "GameStore\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2023-11-15T11:43:22.361Z",
-              "EditorCaption": ""
+              "WhenOpened": "2023-11-15T11:43:22.361Z"
             },
             {
               "$type": "Document",
